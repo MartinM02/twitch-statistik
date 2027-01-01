@@ -1,6 +1,6 @@
 # Deutsche League-of-Legends-Streams auf Twitch
 
-Letzte Messung: **01.01.2027, 17:00 Uhr** - 156 Streams, 5.148 Zuschauer
+Letzte Messung: **01.01.2027, 23:09 Uhr** - 252 Streams, 19.585 Zuschauer
 
 ## Empfehlung
 
@@ -34,7 +34,7 @@ Letzte Messung: **01.01.2027, 17:00 Uhr** - 156 Streams, 5.148 Zuschauer
 | 20:00 | 251 | 14.489 | 57,7 |
 | 21:00 | 263 | 13.332 | 50,8 |
 | 22:00 | 246 | 11.954 | 48,6 |
-| 23:00 | 209 | 11.690 | 56,0 |
+| 23:00 | 209 | 11.771 | 56,2 |
 
 ---
-_1543 Messungen im Abstand von ca. 15 Minuten, Zeitraum 13.07.2026 bis 01.01.2027. Alle Zeiten in deutscher Zeit._
+_1544 Messungen im Abstand von ca. 15 Minuten, Zeitraum 13.07.2026 bis 01.01.2027. Alle Zeiten in deutscher Zeit._
